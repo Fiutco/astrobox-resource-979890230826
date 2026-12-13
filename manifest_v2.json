@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "979890230826",
+    "restype": "watchface",
+    "name": "云隙流光",
+    "description": "蓝天和清透玻璃",
+    "preview": [
+      "media/液态玻璃Pro_浏览图3.webp",
+      "media/液态玻璃Pro_浏览图1.webp",
+      "media/液态玻璃Pro_浏览图2.webp"
+    ],
+    "icon": "media/液态玻璃Pro_图标1比1.webp",
+    "cover": "media/液态玻璃Pro_封面3比2.webp",
+    "author": [
+      {
+        "name": "Fiutco",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.0.0",
+      "file_name": "downloads/液态玻璃Pro.face",
+      "versionCode": 0
+    },
+    "xmrw6": {
+      "version": "0.0.0",
+      "file_name": "downloads/液态玻璃Pro.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
